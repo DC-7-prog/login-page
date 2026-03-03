@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    cursor: default;
+    padding: 1rem;
+    background: #111;
+}
+
+.login-form {
+    background: #222222;
+    padding: 0.2rem;
+    border-radius: 30px;
+    corner-shape: bevel;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-form::before {
+    content:"";
+    position: absolute;
+    width: 200%;
+    height: 40%;
+    background: conic-gradient(gold, rgb(255, 0, 0), gold);
+    animation: rotate 4s linear infinite;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.login-page {
+    padding: 27px 50px;
+    border-radius: 30px;
+    corner-shape: bevel;
+    z-index: 1;
+    inset: 5px;
+    background: #222222;
+    width: 400px;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.title h1 {
+    background: linear-gradient(90deg, gold, orange, red);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.title p {
+    color: orange;
+}
+
+.input-group {
+    margin-top: 30px;
+}
+
+.input-group span {
+    color: goldenrod;
+    
+}
+
+.input-group input {
+    padding: 10px;
+    display: flex;
+    width: 100%;
+    background: none;
+    border: none;
+    border: 1px solid black;
+    border-radius: 8px;
+    outline: none;
+    color: gold;
+    transition: 0.3s ease;
+    margin-top: 7px;
+}
+
+.input-group input:focus {
+    border: 1px solid gold;
+    box-shadow: 2px 0 10px inset black;
+    animation: borderColor 3s infinite alternate;
+}
+
+.input-group input::placeholder {
+    color: rgba(255, 217, 0, 0.326);
+    transition: 0.3s ease;
+}
+
+.input-group input:focus::placeholder {
+    color: transparent;
+}
+
+.option {
+    display: flex;
+    color: goldenrod;
+    margin-top: 0.6rem;
+    justify-content: space-between;
+}
+
+.option input {
+    margin-right: 5px;
+    accent-color: gold;
+    cursor: pointer;
+}
+
+.option span {
+    position: absolute;
+    left: 70px;
+}
+
+.option a {
+    color: goldenrod;
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn {
+    display: flex;
+    justify-content:space-between;
+}
+
+button {
+    margin-top: 25px;
+    margin-bottom: 10px;
+    padding: 10px;
+    width: 90px;
+    border-radius: 8px;
+    border: none;
+    background: none;
+    border: 1px solid gold;
+    color: gold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: gold;
+    color: black;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="login-form">
+        <form class="login-page" id="loginForm">
+        <div class="title">
+            <h1>LOGIN</h1>
+            <p>Login to your account</p>
+        </div>
+
+        <div class="input-group">
+            <span>Email</span>
+            <input type="email" id="email" placeholder="@gmail.com" required>
+        </div>
+
+        <div class="input-group">
+            <span>Password</span>
+            <input type="password" name="password" id="password" placeholder="Password" required minlength="6">
+        </div>
+
+        <div class="option">
+        <input type="checkbox"><span>Remember me</span>
+        <a href="#">Forgot password?</a>
+        </div>
+
+        <div class="btn">
+                <button onclick="exit()">Exit</button>
+                <button type="submit">Enter</button>
+        </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
